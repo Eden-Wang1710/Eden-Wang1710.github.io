@@ -54,6 +54,13 @@ SRFT teaches agents to resist prompt injection by comparing their own mistakes w
 </div>
 </div>
 
+<div class='paper-box' id='mental-verbs' style="scroll-margin-top: 4rem;">
+<div class='paper-box-image'>
+  <div>
+    <div class="badge" style="position: static; display: inline-block; margin: 0 0 .6em;">IPrA 2025</div>
+    <a href="images/mental-verbs.webp" class="image-popup" style="display: block;"><img src="images/mental-verbs.webp" alt="CityU publication record for Speaker’s Use of Mental Verbs to Convey Belief States" width="100%"></a>
+  </div>
+</div>
 <div class='paper-box-text' markdown="1">
 
 [Speaker’s Use of Mental Verbs to Convey Belief States: A Comparison between Humans and Large Language Model (LLM)](https://scholars.cityu.edu.hk/en/publications/speakers-use-of-mental-verbs-to-convey-belief-states-a-comparison) 
@@ -61,6 +68,7 @@ SRFT teaches agents to resist prompt injection by comparing their own mistakes w
 Ruoxi Qi, **Zixuan Wang**, Antoni B. Chan, and Janet H. Hsiao
 <br/><br/>
 19th International Pragmatics Conference, Brisbane, Jun 2025
+</div>
 </div>
 
 
