@@ -47,7 +47,7 @@ I use blogs to record my learning: [Eden's machine learning notebooks](https://w
 
 International Conference on Learning Representations (ICLR), 2027
 
-SRFT teaches agents to resist prompt injection by comparing their own mistakes with actions that follow the user's original request.
+SRFT turns an agent’s own failures into **reasoning supervision** for **agentic SFT**. By contrasting unsafe tool calls with expert alternatives, agents learn to detect prompt injections in tool outputs and anticipate the consequences of following them.
 
 [**Paper**](https://arxiv.org/pdf/2610.04269) \| [**Code and Data**](https://github.com/Eden-Wang1710/srft-repo)
 
@@ -58,7 +58,7 @@ SRFT teaches agents to resist prompt injection by comparing their own mistakes w
 <div class='paper-box-image'>
   <div>
     <div class="badge" style="position: static; display: inline-block; margin: 0 0 .6em;">IPrA 2025</div>
-    <a href="images/mental-verbs.webp" class="image-popup" style="display: block;"><img src="images/mental-verbs.webp" alt="CityU publication record for Speaker’s Use of Mental Verbs to Convey Belief States" width="100%"></a>
+    <a href="images/ipra-2025.png" class="image-popup" style="display: block;"><img src="images/ipra-2025.png" alt="IPrA 2025 paper cover with overlapping speech bubbles reading think and know" width="1774" height="887" style="width: 100%; height: auto;" loading="lazy" decoding="async"></a>
   </div>
 </div>
 <div class='paper-box-text' markdown="1">
