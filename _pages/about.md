@@ -21,8 +21,6 @@ Hi, I'm Zixuan Wang (王子瑄). I'm now a master of Computer Science student at
 
 My research interests focus on **Large Language Models**, primarily in two areas: trustworthiness (*safety*, and *interpretability*) and applications (including *Multi-modal LLM* and *agentic reinforcement learning*).
 
-I use blogs to record my learning: [Eden's machine learning notebooks](https://www.zhihu.com/column/c_1756621321792831489)
-
 
 # 📖 Educations
 - *2025.08 - now*, Master of Science in Engineering in Computer Science, Johns Hopkins University
@@ -102,11 +100,15 @@ Proceedings of the 46th Annual Conference of the Cognitive Science Society 2024 
 
 
 # 💻 Internships
-- Applied Scientist Intern, Microsoft (M365 Core – Frontier Tuning).
-- *2024.09 - 2024.12*, Machine Learning Engineer Intern (in LLM), Baidu, Inc. - TPG - NLP Group (百度自然语言处理部), Shenzhen.
-- *2024.05 - 2024.08*, Machine Learning Engineer Intern (in LLM), Alibaba Group - Alibaba Holding (阿里巴巴控股集团), Hangzhou.
+- *2026.05 - 2026.08*, Applied Scientist Intern, Microsoft (M365 Core – Frontier Tuning), Redmond.
+- *2024.09 - 2024.12*, Machine Learning Engineer Intern, Baidu, Inc. - TPG - NLP Group (百度自然语言处理部), Shenzhen.
+- *2024.05 - 2024.08*, Machine Learning Engineer Intern, Alibaba Group - Alibaba Holding (阿里巴巴控股集团), Hangzhou.
 
   
 # 🎖 Honors and Awards
 - *2024.07* Second place🥈 in 2 tracks, third place🥉 in 3 tracks and best students awards in 2 tracks in **Amazon KDD CUP 2024**, overall ranking 2/508 teams, Awarded 8750 USD, Granted by Amazon. [[Announcement]](https://discourse.aicrowd.com/t/announcing-the-winners-of-amazon-kdd-cup-2024/10758)  [[Leaderboard]](https://www.aicrowd.com/challenges/amazon-kdd-cup-2024-multi-task-online-shopping-challenge-for-llms/leaderboards) 
 - *2021.09 - 2025.06* CityU Full Tuition Scholarship.
+
+
+# ✍️ Chinese blogs
+- [Eden's machine learning notebooks](https://www.zhihu.com/column/c_1756621321792831489)
