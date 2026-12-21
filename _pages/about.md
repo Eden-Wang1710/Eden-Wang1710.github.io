@@ -32,6 +32,28 @@ I use blogs to record my learning: [Eden's machine learning notebooks](https://w
 # 📝 Publications 
 ## Conference
 
+<div class='paper-box' id='srft'>
+<div class='paper-box-image'>
+  <div>
+    <div class="badge" style="position: static; display: inline-block; margin: 0 0 .6em;">ICLR 2027</div>
+    <a href="images/srft.png" style="display: block;"><img src="images/srft.png" alt="SRFT training pipeline from prompt injection and candidate actions to self-reflection and supervised fine-tuning" width="100%"></a>
+  </div>
+</div>
+<div class='paper-box-text' markdown="1">
+
+[Self-Reflection Fine-Tuning: Enhancing Agent Security against Prompt Injection Attacks from Failure Experience](https://arxiv.org/abs/2610.04269)
+
+**Zixuan Wang**, Hao Li, Fengyu Gao, G. Edward Suh, Yi Zeng, Yevgeniy Vorobeychik, Ning Zhang, Chaowei Xiao
+
+International Conference on Learning Representations (ICLR), 2027
+
+SRFT teaches agents to resist prompt injection by comparing their own mistakes with actions that follow the user's original request.
+
+[**Paper**](https://arxiv.org/pdf/2610.04269) \| [**Code and Data**](https://github.com/Eden-Wang1710/srft-repo)
+
+</div>
+</div>
+
 <div class='paper-box-text' markdown="1">
 
 [Speaker’s Use of Mental Verbs to Convey Belief States: A Comparison between Humans and Large Language Model (LLM)](https://scholars.cityu.edu.hk/en/publications/speakers-use-of-mental-verbs-to-convey-belief-states-a-comparison) 
